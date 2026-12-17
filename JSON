@@ -1,0 +1,9 @@
+title	"Stiltsville"
+startSceneId	"scene-1"
+nextSceneId	43
+nextChoiceId	43
+pageBackground	null
+variables	{}
+settings	{ useBgAspect: false, minCanvas: 1000, maxCanvas: 4096, … }
+scenes	{ "scene-1": {…}, "scene-2": {…}, "scene-3": {…}, … }
+sounds	{ 333: "data:audio/mpeg;base64,SUQzBAAAAAAAZVRYWFgAAAAjAAADZW5jb2RpbmdfdG9vbABWaXJ0dWFsREogMjAyNi45MzA2AFREUkMAAAAMAAADMjAyNi0wNS0xN…VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVQ==", Druxy: "data:audio/mpeg;base64,SUQzAwAAABBoAFRJVDIAAAAPAAAB//5EAHIAdQB4AHkAAABUUEUxAAAAMwAAAf/+SQBkAGkAbwB0ACAAYQBuAGQAIABSAGkAYQBuA…AAgAAA0gAAABAAABpAAAACAAADSAAAAEqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqo=", simplestwave2: "data:audio/mpeg;base64,SUQzBAAAAAAAZVRYWFgAAAAjAAADZW5jb2RpbmdfdG9vbABWaXJ0dWFsREogMjAyNi45MzA2AFREUkMAAAAMAAADMjAyNi0wNi0wN…qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqg==", … }
